@@ -1,8 +1,8 @@
 {
   "matrix": {
-    "period_start_at": "2025-12-01 00:00:00",
-    "period_end_at": "2026-11-30 23:59:59",
-    "period_label": "December 2025 - November 2026",
+    "period_start_at": "2026-01-01 00:00:00",
+    "period_end_at": "2026-12-31 23:59:59",
+    "period_label": "January 2026 - December 2026",
     "ranges": [
       {
         "level": 0,
@@ -34,47 +34,6 @@
     "period_total_xp": 7675,
     "weekly_average_xp": 1535,
     "months": [
-      {
-        "month": "2025-12",
-        "label": "December 2025",
-        "weeks": [
-          {
-            "start_at": "2025-12-01 00:00:00",
-            "end_at": "2025-12-07 23:59:59",
-            "xp_earned": 0,
-            "level": 0,
-            "is_placeholder": false
-          },
-          {
-            "start_at": "2025-12-08 00:00:00",
-            "end_at": "2025-12-14 23:59:59",
-            "xp_earned": 0,
-            "level": 0,
-            "is_placeholder": false
-          },
-          {
-            "start_at": "2025-12-15 00:00:00",
-            "end_at": "2025-12-21 23:59:59",
-            "xp_earned": 0,
-            "level": 0,
-            "is_placeholder": false
-          },
-          {
-            "start_at": "2025-12-22 00:00:00",
-            "end_at": "2025-12-28 23:59:59",
-            "xp_earned": 0,
-            "level": 0,
-            "is_placeholder": false
-          },
-          {
-            "start_at": null,
-            "end_at": null,
-            "xp_earned": 0,
-            "level": 0,
-            "is_placeholder": true
-          }
-        ]
-      },
       {
         "month": "2026-01",
         "label": "January 2026",
@@ -525,6 +484,47 @@
             "is_placeholder": false
           }
         ]
+      },
+      {
+        "month": "2026-12",
+        "label": "December 2026",
+        "weeks": [
+          {
+            "start_at": "2026-11-30 00:00:00",
+            "end_at": "2026-12-06 23:59:59",
+            "xp_earned": 0,
+            "level": 0,
+            "is_placeholder": false
+          },
+          {
+            "start_at": null,
+            "end_at": null,
+            "xp_earned": 0,
+            "level": 0,
+            "is_placeholder": true
+          },
+          {
+            "start_at": null,
+            "end_at": null,
+            "xp_earned": 0,
+            "level": 0,
+            "is_placeholder": true
+          },
+          {
+            "start_at": null,
+            "end_at": null,
+            "xp_earned": 0,
+            "level": 0,
+            "is_placeholder": true
+          },
+          {
+            "start_at": null,
+            "end_at": null,
+            "xp_earned": 0,
+            "level": 0,
+            "is_placeholder": true
+          }
+        ]
       }
     ],
     "total_xp": 9495
@@ -542,11 +542,11 @@
     "experienceUntilNextLevel": 570,
     "streakData": {
       "counter": 5,
-      "currentExperiencePoints": 234,
+      "currentExperiencePoints": 0,
       "requiredExperiencePoints": 200,
-      "remainingExperiencePoints": 0,
-      "expiresAt": "2026-11-29T23:59:59+00:00",
-      "isCompleted": true,
+      "remainingExperiencePoints": 200,
+      "expiresAt": "2026-12-06T23:59:59+00:00",
+      "isCompleted": false,
       "inDanger": false,
       "maxStreak": 5,
       "streakSavers": 0
