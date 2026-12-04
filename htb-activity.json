@@ -30,9 +30,9 @@
         "max_xp": 3280
       }
     ],
-    "weeks_active": 5,
-    "period_total_xp": 7675,
-    "weekly_average_xp": 1535,
+    "weeks_active": 6,
+    "period_total_xp": 8050,
+    "weekly_average_xp": 1341.7,
     "months": [
       {
         "month": "2026-01",
@@ -492,8 +492,8 @@
           {
             "start_at": "2026-11-30 00:00:00",
             "end_at": "2026-12-06 23:59:59",
-            "xp_earned": 0,
-            "level": 0,
+            "xp_earned": 375,
+            "level": 1,
             "is_placeholder": false
           },
           {
@@ -527,7 +527,7 @@
         ]
       }
     ],
-    "total_xp": 9495
+    "total_xp": 9870
   },
   "experience": {
     "level": 26,
@@ -537,18 +537,18 @@
     "rankImageBackground": "https://htb-experience-prod-public-storage.s3.amazonaws.com/assets/ranks/backgrounds/apprentice.svg",
     "outroAnimation": "https://htb-experience-prod-public-storage.s3.amazonaws.com/assets/ranks/json/rank_apprentice_out.json",
     "introAnimation": "https://htb-experience-prod-public-storage.s3.amazonaws.com/assets/ranks/json/rank_apprentice_in.json",
-    "totalExperiencePoints": 9495,
-    "levelExperiencePoints": 34,
-    "experienceUntilNextLevel": 570,
+    "totalExperiencePoints": 9870,
+    "levelExperiencePoints": 409,
+    "experienceUntilNextLevel": 195,
     "streakData": {
-      "counter": 5,
-      "currentExperiencePoints": 0,
+      "counter": 6,
+      "currentExperiencePoints": 200,
       "requiredExperiencePoints": 200,
-      "remainingExperiencePoints": 200,
+      "remainingExperiencePoints": 0,
       "expiresAt": "2026-12-06T23:59:59+00:00",
-      "isCompleted": false,
-      "inDanger": true,
-      "maxStreak": 5,
+      "isCompleted": true,
+      "inDanger": false,
+      "maxStreak": 6,
       "streakSavers": 0
     },
     "activeMultipliers": []
